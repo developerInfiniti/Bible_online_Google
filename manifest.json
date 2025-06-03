@@ -3,16 +3,15 @@
     "description": "Библия. Аудио-Библия. Три языка. Поиск.",
     "browser_action": {
         "default_icon": {
-            "38": "images/icon.png"
+            "38": "icon48.png"
             },
         "default_title": "Расширение для чтения библии онлайн.",
-        "default_popup": "labnol.html",
-        "popup": "donate.html"
+        "default_popup": "labnol.html"
     },
     "manifest_version": 2,
     "update_url": "http://clients2.google.com/service/update2/crx",
     "content_security_policy": "script-src 'self' https://www.google.com; object-src 'self'",
-    "version": "0.2",
+    "version": "0.4",
     "icons": { "16": "icon16.png",
         "48": "icon48.png",
         "128": "icon128.png" }
