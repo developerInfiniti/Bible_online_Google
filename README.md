@@ -31,7 +31,7 @@
 
 1. Скачайте или клонируйте репозиторий:
    ```bash
-   git clone https://github.com/AlexeyZelenko/Bible_online_Google.git
+   git clone https://github.com/developerInfiniti/Bible_online_Google.git
    ```
 
 2. Откройте Chrome и перейдите на страницу `chrome://extensions/`
@@ -116,8 +116,8 @@
 
 ## 📞 Контакты
 
-- **GitHub**: [@AlexeyZelenko](https://github.com/AlexeyZelenko)
-- **Проект**: [Bible_online_Google](https://github.com/AlexeyZelenko/Bible_online_Google)
+- **GitHub**: [@developerInfiniti](https://github.com/developerInfiniti)
+- **Проект**: [Bible_online_Google](https://github.com/developerInfiniti/Bible_online_Google)
 
 ## 🙏 Благодарности
 
